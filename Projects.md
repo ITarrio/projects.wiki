@@ -1,4 +1,12 @@
-# Projects
+**Table of Contents**
+* [Algorithms and Data Structures II](https://github.com/ITarrio/projects/wiki/Projects#algorithms-and-data-structures-ii)
+* [Algorithms and Data Structures III](https://github.com/ITarrio/projects/wiki/Projects#algorithms-and-data-structures-iii)
+* [Computer Architecture II](https://github.com/ITarrio/projects/wiki/Projects#computer-architecture-ii)
+* [Numerical Methods](https://github.com/ITarrio/projects/wiki/Projects#numerical-methods)
+* [Operating Systems](https://github.com/ITarrio/projects/wiki/Projects#operating-systems)
+
+
+https://github.com/ITarrio/projects/wiki/Projects#algorithms-and-data-structures-ii
 
 ## Algorithms and Data Structures II
 1. [Abstract Data Types](https://github.com/ZebaSz/algo2-tp1)... [PDF_es](https://github.com/ZebaSz/algo2-tp1/blob/master/Entrega%20electr%C3%B3nica%20RTP%201.pdf)
@@ -17,6 +25,7 @@
 1. [Image Filters, SSE SIMD. C, ASM](https://github.com/ZebaSz/orga2-tp2)... [PDF_es](https://github.com/ZebaSz/orga2-tp2/blob/master/Informe%20-%20Reentrega.pdf)
 2. [System Programming. Bochs, C, ASM](https://github.com/ZebaSz/orga2-tp3)... [PDF_es](https://github.com/ZebaSz/orga2-tp3/blob/master/informe.pdf)
     * Protected Mode, Segmentation, Pagination, MMU, Interruptions, Scheduling.
+
 ## Numerical Methods
 1. [Photometric Stereo. C++, MatLab](https://github.com/ITarrio/metnum-tp1)... [zip_es](https://github.com/ITarrio/metnum-tp1/releases/download/v3.0/RTP1.Mena.Frachtenberg.Goldsmit.Tarrio.Szperling.zip)
     * Matrix Manipulation Gaussian Elimination, Cholesky Decomposition.
@@ -24,6 +33,7 @@
     * Machine Learning, k-NN, PCA, Power Method.
 3. [Data analysis, Flights within the USA. Python, Pandas, Seaborn](https://github.com/ITarrio/metnum-tp3)...
     * Least squares.
+
 ## Operating Systems
 1. [Concurrent HashMap. C++](https://github.com/ZebaSz/so-tp1)... [PDF_es](https://github.com/ZebaSz/so-tp1/blob/master/tp2-enunciado.pdf)
     * Pthreads.
